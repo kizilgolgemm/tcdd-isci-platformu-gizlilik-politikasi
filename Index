@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası - TCDD İşçi Platformu</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        h1 { color: #2c3e50; }
+        h2 { color: #2980b9; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>TCDD İşçi Platformu Gizlilik Politikası</h1>
+    <p><strong>Son Güncelleme Tarihi:</strong> 06.05.2026</p>
+
+    <p>Bu Gizlilik Politikası, <strong>TCDD İşçi Platformu</strong> uygulaması kullanıcılarının verilerinin nasıl toplandığını ve korunduğunu açıklar.</p>
+
+    <h2>1. Toplanan Veriler</h2>
+    <p>Uygulama, temel işlevlerini yerine getirmek ve teknik sorunları gidermek amacıyla cihaz modeli, işletim sistemi sürümü ve uygulama kullanım istatistiklerini toplayabilir.</p>
+
+    <h2>2. Verilerin Kullanımı</h2>
+    <p>Verileriniz yalnızca uygulama deneyimini iyileştirmek, demiryolu çalışanları arasındaki iletişimi desteklemek ve teknik hataları gidermek amacıyla kullanılır.</p>
+
+    <h2>3. İletişim ve Veri Sahibi Hakları</h2>
+    <p>KVKK kapsamındaki haklarınız veya veri silme talepleriniz için bizimle iletişime geçebilirsiniz:</p>
+    <ul>
+        <li><strong>E-posta:</strong> seckincaglayan@windowslive.com</li>
+        <li><strong>Web:</strong> <a href="https://demiryolcu.com.tr">demiryolcu.com.tr</a></li>
+    </ul>
+
+    <p>© 2026 Seçkin Çağlayan</p>
+</body>
+</html>
